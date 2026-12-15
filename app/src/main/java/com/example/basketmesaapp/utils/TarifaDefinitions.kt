@@ -73,7 +73,7 @@ object TarifaDefinitions {
         TarifaDefinicion("Oficial de Mesa", 10, "2ª División Masculina", listOf("2ªdivisionmasculin"), TipoCalculoTarifa.SOLITARIO_CON_AUTORIZACION, valorPorDefecto = 25.50, valorConReferencia = 25.50, valorSolitarioSinAutorizacion = 51.0),
         TarifaDefinicion("Oficial de Mesa", 11, "Senior 1ª", listOf("senior", "1ª"), TipoCalculoTarifa.SOLITARIO_CON_AUTORIZACION, valorPorDefecto = 20.10, valorConReferencia = 20.10, valorSolitarioSinAutorizacion = 40.20),
         TarifaDefinicion("Oficial de Mesa", 12, "Senior 2ª", listOf("senior", "2ª"), TipoCalculoTarifa.SEGUN_NUMERO_OFICIALES, valorPorDefecto = 12.40, numeroOficialesReferencia = 1, valorConReferencia = 19.55),
-        TarifaDefinicion("Oficial de Mesa", 13, "Junior 1ª", listOf("junior", "1ª"), TipoCalculoTarifa.SOLITARIO_CON_AUTORIZACION, valorPorDefecto = 17.0, valorConReferencia = 17.0, valorSolitarioSinAutorizacion = 25.50),
+        TarifaDefinicion("Oficial de Mesa", 13, "Junior 1ª", listOf("junior", "1ª"), TipoCalculoTarifa.SOLITARIO_CON_AUTORIZACION, valorPorDefecto = 17.35, valorConReferencia = 17.35, valorSolitarioSinAutorizacion = 34.70),
         TarifaDefinicion("Oficial de Mesa", 14, "Junior 2ª", listOf("junior", "2ª"), TipoCalculoTarifa.SEGUN_NUMERO_OFICIALES, valorPorDefecto = 11.45, numeroOficialesReferencia = 1, valorConReferencia = 16.20),
         TarifaDefinicion("Oficial de Mesa", 15, "Cadete 1ª", listOf("cadete", "1ª"), TipoCalculoTarifa.FIJO, valorPorDefecto = 11.55),
         TarifaDefinicion("Oficial de Mesa", 16, "Veteranos", listOf("veteran"), TipoCalculoTarifa.FIJO, valorPorDefecto = 13.60)
